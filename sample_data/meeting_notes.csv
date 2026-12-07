@@ -1,0 +1,924 @@
+account_id,meeting_date,csm_code,note
+AC-9313,2026-01-01,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-2144,2026-01-01,CSM-03,Walked through the dashboard with a new team member.
+AC-5662,2026-01-01,CSM-04,The regional pricing test is still running; results look flat.
+AC-3119,2026-01-01,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-1812,2026-01-02,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-7457,2026-01-02,CSM-07,Discussed the roadmap and the next release.
+AC-2103,2026-01-02,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-9137,2026-01-03,CSM-05,Walked through the dashboard with a new team member.
+AC-1861,2026-01-03,CSM-12,The support portal numbers look good; no changes needed.
+AC-6691,2026-01-03,CSM-02,The regional pricing test is still running; results look flat.
+AC-1965,2026-01-04,CSM-04,Quarterly review; usage is steady and the team is happy. A new business unit is starting next quarter and they asked to add it.
+AC-6072,2026-01-05,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-3119,2026-01-05,CSM-03,Reviewed the automation logs; nothing to change.
+AC-8945,2026-01-05,CSM-05,The support portal numbers look good; no changes needed.
+AC-2186,2026-01-06,CSM-04,Their ops lead joined; went through last month's results. Their COO wants fewer manual reports and asked what we have on AI.
+AC-1614,2026-01-06,CSM-12,Short call. Agreed to review again in two weeks. They want customers to self-serve status questions instead of emailing support.
+AC-3119,2026-01-06,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-6220,2026-01-06,CSM-06,Discussed the roadmap and the next release.
+AC-2801,2026-01-06,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-2889,2026-01-06,CSM-02,Walked through the dashboard with a new team member.
+AC-8927,2026-01-06,CSM-07,Their ops lead joined; went through last month's results.
+AC-3361,2026-01-06,CSM-01,Short call. Agreed to review again in two weeks.
+AC-6991,2026-01-07,CSM-10,The regional pricing test is still running; results look flat.
+AC-3028,2026-01-07,CSM-11,Discussed the roadmap and the next release.
+AC-1642,2026-01-07,CSM-07,Short call. Agreed to review again in two weeks.
+AC-8767,2026-01-07,CSM-05,The support portal numbers look good; no changes needed.
+AC-8353,2026-01-08,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-5056,2026-01-09,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-8996,2026-01-09,CSM-11,Checked the API limits after their traffic spike; all fine.
+AC-2064,2026-01-10,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-2696,2026-01-10,CSM-03,Walked through the dashboard with a new team member.
+AC-7164,2026-01-10,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-8841,2026-01-10,CSM-10,They asked for an invoice copy and an updated billing contact.
+AC-2126,2026-01-11,CSM-07,The support portal numbers look good; no changes needed.
+AC-3361,2026-01-11,CSM-01,Short call. Agreed to review again in two weeks. Their COO wants fewer manual reports and asked what we have on AI.
+AC-4657,2026-01-12,CSM-09,Quarterly review; usage is steady and the team is happy.
+AC-5717,2026-01-12,CSM-02,They asked for an invoice copy and an updated billing contact.
+AC-4657,2026-01-13,CSM-09,They asked for an invoice copy and an updated billing contact.
+AC-6924,2026-01-13,CSM-08,Discussed the roadmap and the next release.
+AC-9459,2026-01-13,CSM-08,The support portal numbers look good; no changes needed.
+AC-2408,2026-01-14,CSM-06,Quarterly review; usage is steady and the team is happy.
+AC-7233,2026-01-14,CSM-03,Short call. Agreed to review again in two weeks. They acquired a smaller brand and want it in a separate workspace.
+AC-2677,2026-01-14,CSM-05,Short call. Agreed to review again in two weeks.
+AC-9858,2026-01-15,UNASSIGNED,The regional pricing test is still running; results look flat.
+AC-9858,2026-01-15,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-4078,2026-01-15,CSM-01,Discussed the roadmap and the next release.
+AC-2028,2026-01-15,CSM-12,Walked through the dashboard with a new team member.
+AC-6878,2026-01-15,CSM-12,Short call. Agreed to review again in two weeks.
+AC-1614,2026-01-16,CSM-12,Discussed the roadmap and the next release.
+AC-9711,2026-01-16,CSM-03,Walked through the dashboard with a new team member.
+AC-3887,2026-01-16,CSM-04,Discussed the roadmap and the next release.
+AC-6571,2026-01-16,CSM-04,The support portal numbers look good; no changes needed.
+AC-2144,2026-01-17,CSM-03,The support portal numbers look good; no changes needed.
+AC-7909,2026-01-17,CSM-11,Walked through the dashboard with a new team member.
+AC-9137,2026-01-17,CSM-05,Their ops lead joined; went through last month's results. A new business unit is starting next quarter and they asked to add it.
+AC-2126,2026-01-17,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-5662,2026-01-17,CSM-04,Reviewed the automation logs; nothing to change. Asked for a page where their customers can check order status.
+AC-3753,2026-01-17,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-3056,2026-01-17,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-5337,2026-01-17,CSM-06,Discussed the roadmap and the next release.
+AC-1763,2026-01-18,CSM-05,Their ops lead joined; went through last month's results.
+AC-9791,2026-01-18,CSM-11,The regional pricing test is still running; results look flat.
+AC-5717,2026-01-19,CSM-02,Walked through the dashboard with a new team member.
+AC-1369,2026-01-19,CSM-03,Their ops lead joined; went through last month's results.
+AC-8768,2026-01-19,CSM-01,Short call. Agreed to review again in two weeks. They open a warehouse in the Netherlands next quarter and asked about EU pricing.
+AC-4078,2026-01-20,CSM-01,Discussed the roadmap and the next release.
+AC-8889,2026-01-20,CSM-02,Walked through the dashboard with a new team member.
+AC-6991,2026-01-21,CSM-10,Short call. Agreed to review again in two weeks.
+AC-5070,2026-01-21,CSM-04,Checked the API limits after their traffic spike; all fine.
+AC-2064,2026-01-21,UNASSIGNED,Reviewed the automation logs; nothing to change.
+AC-9134,2026-01-21,CSM-11,Short call. Agreed to review again in two weeks.
+AC-8945,2026-01-21,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-2408,2026-01-22,CSM-06,Walked through the dashboard with a new team member.
+AC-6924,2026-01-22,CSM-08,Reviewed the automation logs; nothing to change.
+AC-9088,2026-01-22,CSM-08,Walked through the dashboard with a new team member.
+AC-5561,2026-01-22,CSM-12,Quarterly review; usage is steady and the team is happy.
+AC-4657,2026-01-23,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-2126,2026-01-23,CSM-07,Short call. Agreed to review again in two weeks.
+AC-8359,2026-01-23,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-8945,2026-01-23,CSM-05,The support portal numbers look good; no changes needed.
+AC-6613,2026-01-23,CSM-09,Discussed the roadmap and the next release.
+AC-2271,2026-01-24,CSM-03,Walked through the dashboard with a new team member.
+AC-2103,2026-01-24,CSM-03,Reviewed the automation logs; nothing to change.
+AC-6109,2026-01-24,CSM-11,Walked through the dashboard with a new team member.
+AC-7499,2026-01-25,CSM-07,Reviewed the automation logs; nothing to change.
+AC-3945,2026-01-25,CSM-04,They asked for an invoice copy and an updated billing contact. They acquired a smaller brand and want it in a separate workspcae.
+AC-8053,2026-01-25,CSM-02,The support portal numbers look good; no changes needed.
+AC-9445,2026-01-25,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-3659,2026-01-25,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-1968,2026-01-26,CSM-07,Short call. Agreed to review again in two weeks.
+AC-1197,2026-01-26,CSM-05,Reviewed the automation logs; nothing to change.
+AC-3181,2026-01-27,CSM-04,Short call. Agreed to review again in two weeks.
+AC-2929,2026-01-27,CSM-11,Walked through the dashboard with a new team member.
+AC-5070,2026-01-27,CSM-04,Walked through the dashboard with a new team member.
+AC-6220,2026-01-27,CSM-06,Discussed the roadmap and the next release.
+AC-7457,2026-01-27,CSM-07,Reviewed the automation logs; nothing to change.
+AC-8889,2026-01-27,CSM-02,Short call. Agreed to review again in two weeks.
+AC-5132,2026-01-27,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-6305,2026-01-28,CSM-01,Discussed the roadmap and the next release.
+AC-2934,2026-01-28,CSM-09,Short call. Agreed to review again in two weeks.
+AC-2320,2026-01-28,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-4999,2026-02-01,CSM-01,Their ops lead joined; went through last month's results.
+AC-6072,2026-02-01,CSM-07,Short call. Agreed to review again in two weeks.
+AC-8945,2026-02-01,CSM-05,The support portal numbers look good; no changes needed.
+AC-5304,2026-02-01,CSM-01,They asked for an invoice copy and an updated billing contact. They want customers to self-serve status questions instead of emailing support.
+AC-8481,2026-02-01,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-4517,2026-02-02,CSM-02,Reviewed the automation logs; nothing to change.
+AC-8301,2026-02-02,CSM-03,The regional pricing test is still running; results look flat.
+AC-4575,2026-02-02,CSM-02,Quarterly review; usage is steady and the team is happy. Asked whether repetitive approval setps could run as a workflow.
+AC-8359,2026-02-02,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-2359,2026-02-02,CSM-11,The regional pricing test is still running; results look flat.
+AC-8634,2026-02-02,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-2934,2026-02-03,CSM-09,Walked through the dashboard with a new team member.
+AC-7850,2026-02-04,CSM-01,Walked through the dashboard with a new team member.
+AC-1003,2026-02-04,CSM-05,The support portal numbers look good; no changes needed.
+AC-8927,2026-02-04,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-3961,2026-02-05,CSM-04,The support portal numbers look good; no changes needed.
+AC-8628,2026-02-05,CSM-05,Reviewed the automation logs; nothing to change.
+AC-6691,2026-02-05,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-1791,2026-02-06,CSM-02,The regional pricing test is still running; results look flat.
+AC-2486,2026-02-06,CSM-03,Short call. Agreed to review again in two weeks.
+AC-8564,2026-02-06,CSM-10,They asked for an invoice copy and an updated billing contact.
+AC-2918,2026-02-06,CSM-10,The support portal numbers look good; no changes needed.
+AC-2677,2026-02-06,CSM-05,Their ops lead joined; went through last month's results.
+AC-6109,2026-02-06,CSM-11,Discussed the roadmap and the next release.
+AC-1791,2026-02-07,CSM-02,The support portal numbers look good; no changes needed.
+AC-2186,2026-02-07,CSM-04,Discussed the roadmap and the next release.
+AC-2408,2026-02-07,CSM-06,Walked through the dashboard with a new team member.
+AC-2929,2026-02-07,CSM-11,Checked the API limits after their traffic spike; all fine.
+AC-8474,2026-02-07,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-8301,2026-02-07,CSM-03,Their ops lead joined; went through last month's results.
+AC-7560,2026-02-07,CSM-12,Short call. Agreed to review again in two weeks.
+AC-2144,2026-02-08,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-2320,2026-02-08,CSM-01,Checked the API limits after their traffic spike; all fine.
+AC-1197,2026-02-08,CSM-05,They asked for an invoice copy and an updated billing contact. Their COO wants fewer manual reports and asked what we have on AI.
+AC-7804,2026-02-09,CSM-12,Discussed the roadmap and the next release.
+AC-4800,2026-02-09,CSM-05,Their ops lead joined; went through last month's results.
+AC-2407,2026-02-09,CSM-01,The support portal numbers look good; no changes needed.
+AC-8474,2026-02-10,CSM-07,Short call. Agreed to review again in two weeks.
+AC-5561,2026-02-10,CSM-12,Checked the API limits after their traffic spike; all fine.
+AC-2152,2026-02-10,CSM-05,Short call. Agreed to review again in two weeks.
+AC-8870,2026-02-10,CSM-06,Reviewed the automation logs; nothing to change.
+AC-7164,2026-02-11,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-5132,2026-02-11,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-8634,2026-02-11,CSM-12,The support portal numbers look good; no changes needed.
+AC-7536,2026-02-12,CSM-07,The support portal numbers look good; no changes needed.
+AC-3659,2026-02-12,UNASSIGNED,Reviewed the automation logs; nothing to change. They acquired a smaller brand and want it in a separate workspace.
+AC-8841,2026-02-12,CSM-10,Their ops lead joined; went through last month's results.
+AC-2542,2026-02-13,CSM-11,Discussed the roadmap and the next release. A new bsuiness unit is starting next quarter and they asked to add it.
+AC-6072,2026-02-13,CSM-07,Walked through the dashboard with a new team member.
+AC-3478,2026-02-13,CSM-05,Their ops lead joined; went through last month's results.
+AC-9133,2026-02-14,CSM-07,Quarterly review; usage is steady and the team is happy. They acquired a smaller brand and want it in a separate workspace.
+AC-6685,2026-02-14,CSM-05,Reviewed the automation logs; nothing to change.
+AC-9791,2026-02-14,CSM-11,Discussed the roadmap and the next release.
+AC-2152,2026-02-14,CSM-05,Reviewed the automation logs; nothing to change.
+AC-2918,2026-02-15,CSM-10,They asked for an invoice copy and an updated billing contact.
+AC-4822,2026-02-15,CSM-01,Checked the API limits after their traffic spike; all fine. Expanding to the UK in January; asked how local pricing would work.
+AC-2199,2026-02-16,CSM-09,The regional pricing test is still running; results look flat. A new business unit is starting next quarter and they asked to add it.
+AC-3056,2026-02-16,UNASSIGNED,They asked for an invoice copy and an updated billing contact.
+AC-2152,2026-02-16,CSM-05,The support portal numbers look good; no changes needed.
+AC-9604,2026-02-17,CSM-08,Quarterly review; usage is steady and the team is happy.
+AC-2271,2026-02-17,CSM-03,The regional pricing test is still running; results look flat.
+AC-9134,2026-02-17,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-2320,2026-02-17,CSM-01,Reviewed the automation logs; nothing to change.
+AC-4575,2026-02-18,CSM-02,Discussed the roadmap and the next release.
+AC-5056,2026-02-18,CSM-07,Discussed the roadmap and the next release.
+AC-8053,2026-02-18,CSM-02,Discussed the roadmap and the next release.
+AC-7164,2026-02-18,CSM-02,Reviewed the automation logs; nothing to change.
+AC-3433,2026-02-18,CSM-10,Short call. Agreed to review again in two weeks.
+AC-8996,2026-02-18,CSM-11,Their ops lead joined; went through last month's results.
+AC-3028,2026-02-19,CSM-11,Their ops lead joined; went through last month's results.
+AC-4078,2026-02-19,CSM-01,Reviewed the automation logs; nothing to change.
+AC-5304,2026-02-19,CSM-01,Reviewed the automation logs; nothing to change.
+AC-2677,2026-02-19,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-2186,2026-02-20,CSM-04,Discussed the roadmap and the next release.
+AC-1994,2026-02-20,CSM-04,Discussed the roadmap and the next release.
+AC-2486,2026-02-21,CSM-03,Reviewed the automation logs; nothing to change.
+AC-1976,2026-02-21,CSM-03,The regional pricing test is still running; results look flat. Expanding to the UK in January; asked how local pricing would work.
+AC-3725,2026-02-21,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-3363,2026-02-22,CSM-12,Reviewed the automation logs; nothing to change.
+AC-2064,2026-02-22,UNASSIGNED,The regional pricing test is still running; results look flat.
+AC-4657,2026-02-23,CSM-09,The regional pricing test is still running; results look flat.
+AC-5070,2026-02-23,CSM-04,Checked the API limits after their traffic spike; all fine.
+AC-6072,2026-02-23,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-3119,2026-02-23,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-3119,2026-02-23,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-5056,2026-02-23,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-8359,2026-02-23,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-2677,2026-02-23,CSM-05,The support portal numbers look good; no changes needed.
+AC-7468,2026-02-24,CSM-07,The support portal numbers look good; no changes needed.
+AC-7468,2026-02-24,CSM-07,Discussed the roadmap and the next release.
+AC-3961,2026-02-24,CSM-04,Discussed the roadmap and the next release.
+AC-2934,2026-02-24,CSM-09,Checked the API limits after their traffic spike; all fine. Their COO wants fewer manual reports and asked what we have on AI.
+AC-9134,2026-02-24,CSM-11,Walked through the dashboard with a new team member.
+AC-5552,2026-02-24,CSM-10,The support portal numbers look good; no changes needed.
+AC-3243,2026-02-24,CSM-10,The regional pricing test is still running; results look flat.
+AC-9791,2026-02-24,CSM-11,Reviewed the automation logs; nothing to change.
+AC-8768,2026-02-24,CSM-01,The international expansion is on hold until next year.
+AC-8005,2026-02-25,CSM-09,Discussed the roadmap and the next release.
+AC-8767,2026-02-25,CSM-05,Their ops lead joined; went through last month's results.
+AC-8564,2026-02-25,CSM-10,The support portal numbers look good; no changes needed.
+AC-2028,2026-02-26,CSM-12,The support portal numbers look good; no changes needed.
+AC-3753,2026-02-26,CSM-01,Walked through the dashboard with a new team member.
+AC-2918,2026-02-26,CSM-10,Checked the API limits after their traffic spike; all fine.
+AC-1994,2026-02-27,CSM-04,Their ops lead joined; went through last month's results.
+AC-5662,2026-02-27,CSM-04,Discussed the roadmap and the next release.
+AC-3243,2026-02-27,CSM-10,They asked for an invoice copy and an updated billing contact.
+AC-2696,2026-02-27,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-6691,2026-02-27,CSM-02,Discussed the roadmap and the next release.
+AC-5717,2026-02-28,CSM-02,Short call. Agreed to review again in two weeks.
+AC-6685,2026-02-28,CSM-05,Short call. Agreed to review again in two weeks.
+AC-8841,2026-02-28,CSM-10,Quarterly review; usage is steady and the team is happy.
+AC-2144,2026-03-01,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-9604,2026-03-01,CSM-08,The support portal numbers look good; no changes needed.
+AC-4575,2026-03-01,CSM-02,The support portal numbers look good; no changes needed.
+AC-4822,2026-03-01,CSM-01,Their ops lead joined; went through last month's results.
+AC-7536,2026-03-01,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-8996,2026-03-01,CSM-11,Reviewed the automation logs; nothing to change.
+AC-2934,2026-03-02,CSM-09,Their CFO decided against new AI tools this year.
+AC-9088,2026-03-02,CSM-08,The support portal numbers look good; no changes needed.
+AC-8053,2026-03-02,CSM-02,Reviewed the automation logs; nothing to change.
+AC-2677,2026-03-02,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-9791,2026-03-02,CSM-11,Reviewed the automation logs; nothing to change.
+AC-8870,2026-03-02,CSM-06,Quarterly review; usage is steady and the team is happy.
+AC-6737,2026-03-03,CSM-10,The support portal numbers look good; no changes needed.
+AC-8474,2026-03-03,CSM-07,Discussed the roadmap and the next release.
+AC-1994,2026-03-03,CSM-04,Reviewed the automation logs; nothing to change.
+AC-9088,2026-03-03,CSM-08,They asked for an invoice copy and an updated billing contact.
+AC-6613,2026-03-03,CSM-09,They asked for an invoice copy and an updated billing contact.
+AC-3028,2026-03-04,CSM-11,Reviewed the automation logs; nothing to change.
+AC-8474,2026-03-04,CSM-07,Discussed the roadmap and the next release.
+AC-8474,2026-03-04,CSM-07,Reviewed the automation logs; nothing to change.
+AC-2929,2026-03-05,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-3987,2026-03-05,CSM-03,Their ops lead joined; went through last month's results.
+AC-2103,2026-03-05,CSM-03,Their ops lead joined; went through last month's results.
+AC-6305,2026-03-06,CSM-01,The regional pricing test is still running; results look flat.
+AC-2144,2026-03-06,CSM-03,Walked through the dashboard with a new team member.
+AC-5561,2026-03-06,CSM-12,Checked the API limits after their traffic spike; all fine.
+AC-6571,2026-03-06,CSM-04,The support portal numbers look good; no changes needed.
+AC-4575,2026-03-07,CSM-02,Reviewed the automation logs; nothing to change.
+AC-2320,2026-03-07,CSM-01,Discussed the roadmap and the next release.
+AC-7804,2026-03-07,CSM-12,Short call. Agreed to review again in two weeks.
+AC-2186,2026-03-08,CSM-04,Discussed the roadmap and the next release.
+AC-3471,2026-03-09,CSM-01,Quarterly review; usage is steady and the team is happy.
+AC-7499,2026-03-09,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-6823,2026-03-09,CSM-07,Discussed the roadmap and the next release.
+AC-6220,2026-03-09,CSM-06,The regional pricing test is still running; results look flat.
+AC-9711,2026-03-10,CSM-03,Their ops lead joined; went through last month's results.
+AC-9088,2026-03-10,CSM-08,Quarterly review; usage is steady and the team is happy.
+AC-7164,2026-03-10,CSM-02,The support portal numbers look good; no changes needed.
+AC-1763,2026-03-11,CSM-05,Short call. Agreed to review again in two weeks.
+AC-1197,2026-03-11,CSM-05,Short call. Agreed to review again in two weeks.
+AC-9445,2026-03-11,CSM-05,Reviewed the automation logs; nothing to change. A new business unit is starting next quarter and they asked to add it.
+AC-7457,2026-03-11,CSM-07,Short call. Agreed to review again in two weeks.
+AC-1417,2026-03-11,CSM-11,Reviewed the automation logs; nothing to change.
+AC-5337,2026-03-11,CSM-06,Walked through the dashboard with a new team member.
+AC-4657,2026-03-12,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-2152,2026-03-12,CSM-05,Walked through the dashboard with a new team member.
+AC-2186,2026-03-13,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-4999,2026-03-13,CSM-01,Walked through the dashboard with a new team member.
+AC-8353,2026-03-13,CSM-04,The support portal numbers look good; no changes needed.
+AC-6878,2026-03-13,CSM-12,Their ops lead joined; went through last month's results.
+AC-2359,2026-03-13,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-4822,2026-03-13,CSM-01,Walked through the dashboard with a new team member.
+AC-8889,2026-03-13,CSM-02,They asked for an invoice copy and an updated billing contact.
+AC-7560,2026-03-13,CSM-12,Walked through the dashboard with a new team member.
+AC-4407,2026-03-13,UNASSIGNED,Discussed the roadmap and the next release.
+AC-3433,2026-03-13,CSM-10,Discussed the roadmap and the next release.
+AC-1763,2026-03-14,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-1976,2026-03-14,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-8353,2026-03-14,CSM-04,The support portal numbers look good; no changes needed.
+AC-5561,2026-03-14,CSM-12,The support portal numbers look good; no changes needed.
+AC-9604,2026-03-15,CSM-08,They asked for an invoice copy and an updated billing contact.
+AC-2199,2026-03-15,CSM-09,Reviewed the automation logs; nothing to change.
+AC-3478,2026-03-15,CSM-05,The support portal numbers look good; no changes needed. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-9791,2026-03-15,CSM-11,Discussed the roadmap and the next release.
+AC-9313,2026-03-16,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-2408,2026-03-16,CSM-06,Their ops lead joined; went through last month's results.
+AC-3490,2026-03-16,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-6572,2026-03-16,CSM-11,Checked the API limits after their traffic spike; all fine.
+AC-4800,2026-03-16,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-5304,2026-03-16,CSM-01,Reviewed the automation logs; nothing to change.
+AC-2677,2026-03-16,CSM-05,The support portal numbers look good; no changes needed.
+AC-8634,2026-03-16,CSM-12,Checked the API limits after their traffic spike; all fine.
+AC-6305,2026-03-17,CSM-01,The support portal numbers look good; no changes needed.
+AC-1812,2026-03-17,UNASSIGNED,Their ops lead joined; went through last month's results. They want to automate the weekly export and asked what it would take.
+AC-3753,2026-03-17,CSM-01,Short call. Agreed to review again in two weeks.
+AC-9134,2026-03-17,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-6691,2026-03-17,CSM-02,Discussed the roadmap and the next release.
+AC-1763,2026-03-18,CSM-05,Reviewed the automation logs; nothing to change.
+AC-4575,2026-03-18,CSM-02,They decided against automating it for now.
+AC-8053,2026-03-18,CSM-02,They asked for an invoice copy and an updated billing contact.
+AC-8634,2026-03-18,CSM-12,Walked through the dashboard with a new team member.
+AC-8481,2026-03-19,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-6305,2026-03-20,CSM-01,Quarterly review; usage is steady and the team is happy.
+AC-3945,2026-03-20,CSM-04,Discussed the roadmap and the next release.
+AC-3490,2026-03-20,CSM-05,Reviewed the automation logs; nothing to change.
+AC-4575,2026-03-20,CSM-02,The regional pricing test is still running; results look flat.
+AC-6924,2026-03-21,CSM-08,Their ops lead joined; went through last month's results.
+AC-6823,2026-03-21,CSM-07,Their ops lead joined; went through last month's results.
+AC-5709,2026-03-21,CSM-11,Discussed the roadmap and the next release.
+AC-6140,2026-03-22,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-8945,2026-03-22,CSM-05,The support portal numbers look good; no changes needed.
+AC-1614,2026-03-23,CSM-12,Discussed the roadmap and the next release.
+AC-7851,2026-03-23,CSM-07,Discussed the roadmap and the next release.
+AC-3725,2026-03-23,CSM-03,Their ops lead joined; went through last month's results.
+AC-1417,2026-03-23,CSM-11,Walked through the dashboard with a new team member.
+AC-6691,2026-03-23,CSM-02,Walked through the dashboard with a new team member.
+AC-2103,2026-03-24,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-3361,2026-03-24,CSM-01,Reviewed the automation logs; nothing to change.
+AC-1197,2026-03-25,CSM-05,Their CFO decided against new AI tools this year.
+AC-2152,2026-03-25,CSM-05,Discussed the roadmap and the next release.
+AC-2889,2026-03-25,CSM-02,Short call. Agreed to review again in two weeks.
+AC-8104,2026-03-26,CSM-05,Reviewed the automation logs; nothing to change.
+AC-2929,2026-03-26,CSM-11,Their ops lead joined; went through last month's results.
+AC-3659,2026-03-26,UNASSIGNED,They asked for an invoice copy and an updated billing contact.
+AC-9711,2026-03-27,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-6924,2026-03-27,CSM-08,They asked for an invoice copy and an updated billing contact.
+AC-2533,2026-03-27,CSM-12,Discussed the roadmap and the next release.
+AC-5662,2026-03-27,CSM-04,The support portal numbers look good; no changes needed.
+AC-2407,2026-03-27,CSM-01,Checked the API limits after their traffic spike; all fine.
+AC-4943,2026-03-28,CSM-02,They asked for an invoice copy and an updated billing contact.
+AC-3887,2026-03-28,CSM-04,Walked through the dashboard with a new team member.
+AC-7457,2026-03-28,CSM-07,Reviewed the automation logs; nothing to change.
+AC-8353,2026-04-01,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-7521,2026-04-01,CSM-08,The regional pricing test is still running; results look flat.
+AC-3028,2026-04-02,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-7468,2026-04-03,CSM-07,Checked the API limits after their traffic spike; all fine. They acquired a smaller brand and want it in a separate workspace.
+AC-9387,2026-04-03,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-3753,2026-04-03,CSM-01,Quarterly review; usage is steady and the team is happy.
+AC-2341,2026-04-04,CSM-08,Quarterly review; usage is steady and the team is happy.
+AC-8353,2026-04-04,CSM-04,The regional pricing test is still running; results look flat.
+AC-4575,2026-04-04,CSM-02,Discussed the roadmap and the next release.
+AC-9791,2026-04-04,CSM-11,Checked the API limits after their traffic spike; all fine.
+AC-9779,2026-04-05,CSM-09,Their ops lead joined; went through last month's results.
+AC-6685,2026-04-05,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-8359,2026-04-05,CSM-03,Their ops lead joined; went through last month's results. Asked whether repetitive approval steps could run as a workflow.
+AC-4800,2026-04-05,CSM-05,The regional pricing test is still running; results look flat. They acquired a smaller brand and want it in a separate workspace.
+AC-8219,2026-04-05,CSM-06,Their ops lead joined; went through last month's results.
+AC-4407,2026-04-05,UNASSIGNED,Reviewed the automation logs; nothing to change.
+AC-5132,2026-04-05,CSM-03,Reviewed the automation logs; nothing to change.
+AC-9459,2026-04-05,CSM-08,The support portal numbers look good; no changes needed.
+AC-2596,2026-04-06,CSM-10,Their ops lead joined; went through last month's results.
+AC-7560,2026-04-06,CSM-12,Discussed the roadmap and the next release.
+AC-9791,2026-04-06,CSM-11,The support portal numbers look good; no changes needed. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-4943,2026-04-07,CSM-02,The support portal numbers look good; no changes needed.
+AC-3753,2026-04-07,CSM-01,Discussed the roadmap and the next release.
+AC-9445,2026-04-07,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-1812,2026-04-08,UNASSIGNED,They decided against automating it for now.
+AC-9604,2026-04-08,CSM-08,The regional pricing test is still running; results look flat.
+AC-2199,2026-04-08,CSM-09,Discussed the roadmap and the next release.
+AC-2144,2026-04-09,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-2688,2026-04-09,CSM-08,Short call. Agreed to review again in two weeks.
+AC-3490,2026-04-09,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-8768,2026-04-09,CSM-01,Short call. Agreed to review again in two weeks.
+AC-8634,2026-04-09,CSM-12,Walked through the dashboard with a new team member.
+AC-3471,2026-04-10,CSM-01,Discussed the roadmap and the next release. A new business unit is starting next quarter and they asked to add it.
+AC-2186,2026-04-10,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-9459,2026-04-10,CSM-08,Walked through the dashboard with a new team member.
+AC-1197,2026-04-11,CSM-05,Short call. Agreed to review again in two weeks.
+AC-8301,2026-04-12,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-3119,2026-04-12,CSM-03,Short call. Agreed to review again in two weeks.
+AC-3056,2026-04-13,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-4078,2026-04-14,CSM-01,Short call. Agreed to review again in two weeks.
+AC-8474,2026-04-14,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-6072,2026-04-14,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-7560,2026-04-14,CSM-12,Quarterly review; usage is steady and the team is happy.
+AC-2186,2026-04-15,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-2408,2026-04-15,CSM-06,The regional pricing test is still running; results look flat. Their team still does the reconciliation by hand and asked if we can automate it.
+AC-4657,2026-04-15,CSM-09,Reviewed the automation logs; nothing to change.
+AC-2271,2026-04-15,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-5056,2026-04-15,CSM-07,Reviewed the automation logs; nothing to change.
+AC-2320,2026-04-15,CSM-01,Their ops lead joined; went through last month's results.
+AC-7536,2026-04-15,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-9791,2026-04-15,CSM-11,Discussed the roadmap and the next release.
+AC-9313,2026-04-16,UNASSIGNED,The regional pricing test is still running; results look flat. Their support team is flooded with where-is-my-order tickets.
+AC-7851,2026-04-16,CSM-07,Walked through the dashboard with a new team member.
+AC-3753,2026-04-16,CSM-01,Checked the API limits after their traffic spike; all fine.
+AC-1614,2026-04-17,CSM-12,Walked through the dashboard with a new team member.
+AC-2486,2026-04-17,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-1763,2026-04-17,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-5717,2026-04-17,CSM-02,Walked through the dashboard with a new team member.
+AC-3725,2026-04-17,CSM-03,Short call. Agreed to review again in two weeks.
+AC-5561,2026-04-17,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-4822,2026-04-18,CSM-01,Walked through the dashboard with a new team member.
+AC-3361,2026-04-18,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-4657,2026-04-19,CSM-09,Walked through the dashboard with a new team member.
+AC-3725,2026-04-19,CSM-03,Reviewed the automation logs; nothing to change. They are launching in Canada next quarter and asked how we can spuport it.
+AC-6220,2026-04-19,CSM-06,Short call. Agreed to review again in two weeks.
+AC-8564,2026-04-20,CSM-10,Reviewed the automation logs; nothing to change.
+AC-6571,2026-04-20,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-3433,2026-04-20,CSM-10,Short call. Agreed to review again in two weeks.
+AC-7909,2026-04-21,CSM-11,The regional pricing test is still running; results look flat.
+AC-7804,2026-04-21,CSM-12,The support portal numbers look good; no changes needed.
+AC-9758,2026-04-21,CSM-06,Their ops lead joined; went through last month's results.
+AC-8481,2026-04-21,CSM-07,The support portal numbers look good; no changes needed.
+AC-2696,2026-04-21,CSM-03,Short call. Agreed to review again in two weeks.
+AC-4078,2026-04-22,CSM-01,Short call. Agreed to review again in two weeks.
+AC-8628,2026-04-22,CSM-05,Discussed the roadmap and the next release.
+AC-6737,2026-04-22,CSM-10,Discussed the roadmap and the next release.
+AC-1369,2026-04-22,CSM-03,The regional pricing test is still running; results look flat.
+AC-1197,2026-04-22,CSM-05,Reviewed the automation logs; nothing to change.
+AC-3645,2026-04-22,CSM-03,The support portal numbers look good; no changes needed.
+AC-7955,2026-04-23,CSM-01,The regional pricing test is still running; results look flat. Their team still does the reconciliation by hand and asked if we can automate it.
+AC-8005,2026-04-23,CSM-09,The support portal numbers look good; no changes needed.
+AC-2533,2026-04-23,CSM-12,Their ops lead joined; went through last month's results.
+AC-1369,2026-04-23,CSM-03,Quarterly review; usage is steady and the team is happy. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-7468,2026-04-24,CSM-07,Discussed the roadmap and the next release.
+AC-7851,2026-04-24,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-6737,2026-04-24,CSM-10,Walked through the dashboard with a new team member.
+AC-7405,2026-04-24,CSM-03,Their ops lead joined; went through last month's results.
+AC-5132,2026-04-24,CSM-03,The support portal numbers look good; no changes needed.
+AC-3645,2026-04-24,CSM-03,Walked through the dashboard with a new team member.
+AC-5552,2026-04-25,CSM-10,Discussed the roadmap and the next release.
+AC-7560,2026-04-25,CSM-12,Their ops lead joined; went through last month's results.
+AC-7101,2026-04-26,CSM-10,Discussed the roadmap and the next release. Their team still does the reconciliation by hand and aksed if we can automate it.
+AC-5070,2026-04-26,CSM-04,Reviewed the automation logs; nothing to change.
+AC-5919,2026-04-26,CSM-05,Their ops lead joined; went through last month's results.
+AC-6627,2026-04-26,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-8474,2026-04-26,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-2064,2026-04-26,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-6072,2026-04-27,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-3702,2026-04-28,CSM-02,Walked through the dashboard with a new team member. Their support team is flooded with where-is-my-order tickets.
+AC-6737,2026-04-28,CSM-10,The support portal numbers look good; no changes needed.
+AC-2533,2026-04-28,CSM-12,Walked through the dashboard with a new team member.
+AC-8564,2026-04-28,CSM-10,Short call. Agreed to review again in two weeks.
+AC-6220,2026-04-28,CSM-06,The regional pricing test is still running; results look flat.
+AC-8870,2026-04-28,CSM-06,Walked through the dashboard with a new team member.
+AC-9459,2026-05-01,CSM-08,Reviewed the automation logs; nothing to change.
+AC-6924,2026-05-02,CSM-08,Reviewed the automation logs; nothing to change. They want to automate the weekly export and asked what it would take.
+AC-3243,2026-05-02,CSM-10,Their ops lead joined; went through last month's results.
+AC-6957,2026-05-02,CSM-06,They asked for an invoice copy and an updated billing contact.
+AC-5709,2026-05-03,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-3887,2026-05-03,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-6991,2026-05-04,CSM-10,The support portal numbers look good; no changes needed.
+AC-5422,2026-05-04,CSM-11,The support portal numbers look good; no changes needed.
+AC-5561,2026-05-04,CSM-12,Quarterly review; usage is steady and the team is happy.
+AC-2674,2026-05-04,CSM-11,Their ops lead joined; went through last month's results.
+AC-5717,2026-05-05,CSM-02,The regional pricing test is still running; results look flat.
+AC-2889,2026-05-05,CSM-02,Quarterly review; usage is steady and the team is happy.
+AC-8359,2026-05-06,CSM-03,The support portal numbers look good; no changes needed.
+AC-8053,2026-05-06,CSM-02,Reviewed the automation logs; nothing to change.
+AC-7804,2026-05-06,CSM-12,Discussed the roadmap and the next release.
+AC-5132,2026-05-06,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-1614,2026-05-07,CSM-12,Discussed the roadmap and the next release.
+AC-6072,2026-05-07,CSM-07,The regional pricing test is still running; results look flat.
+AC-3887,2026-05-07,CSM-04,Walked through the dashboard with a new team member.
+AC-7468,2026-05-08,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-4780,2026-05-08,CSM-08,Checked the API limits after their traffic spike; all fine.
+AC-8481,2026-05-08,CSM-07,The regional pricing test is still running; results look flat.
+AC-7536,2026-05-08,CSM-07,Walked through the dashboard with a new team member.
+AC-2144,2026-05-09,CSM-03,The support portal numbers look good; no changes needed.
+AC-7955,2026-05-09,CSM-01,They decided against automating it for now.
+AC-4374,2026-05-09,UNASSIGNED,Short call. Agreed to review again in two weeks. Expanding to the UK in January; asked how local pricing would work.
+AC-9604,2026-05-09,CSM-08,Quarterly review; usage is steady and the team is happy.
+AC-2271,2026-05-09,CSM-03,The support portal numbers look good; no changes needed.
+AC-2801,2026-05-09,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-8927,2026-05-09,CSM-07,Reviewed the automation logs; nothing to change. Expanding to the UK in January; asked how local pricing would work.
+AC-2407,2026-05-09,CSM-01,The regional pricing test is still running; results look flat. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-3361,2026-05-09,CSM-01,Walked through the dashboard with a new team member.
+AC-3961,2026-05-10,CSM-04,Their ops lead joined; went through last month's results.
+AC-8628,2026-05-10,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-7405,2026-05-10,CSM-03,Walked through the dashboard with a new team member.
+AC-8219,2026-05-10,CSM-06,They asked for an invoice copy and an updated billing contact.
+AC-5919,2026-05-11,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-6220,2026-05-11,CSM-06,Short call. Agreed to review again in two weeks.
+AC-4407,2026-05-11,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-6572,2026-05-12,CSM-11,The support portal numbers look good; no changes needed.
+AC-2533,2026-05-12,CSM-12,Checked the API limits after their traffic spike; all fine.
+AC-7405,2026-05-12,CSM-03,Reviewed the automation logs; nothing to change.
+AC-8053,2026-05-12,CSM-02,Discussed the roadmap and the next release.
+AC-6691,2026-05-12,CSM-02,Their ops lead joined; went through last month's results.
+AC-1994,2026-05-13,CSM-04,Discussed the roadmap and the next release.
+AC-3987,2026-05-13,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-5337,2026-05-13,CSM-06,Their ops lead joined; went through last month's results.
+AC-6924,2026-05-14,CSM-08,They asked for an invoice copy and an updated billing contact.
+AC-4999,2026-05-14,CSM-01,Reviewed the automation logs; nothing to change.
+AC-2126,2026-05-14,CSM-07,Their ops lead joined; went through last month's results.
+AC-8301,2026-05-14,CSM-03,Their ops lead joined; went through last month's results.
+AC-3887,2026-05-14,CSM-04,Short call. Agreed to review again in two weeks.
+AC-3490,2026-05-15,CSM-05,Walked through the dashboard with a new team member.
+AC-6572,2026-05-15,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-2674,2026-05-15,CSM-11,The regional pricing test is still running; results look flat.
+AC-2320,2026-05-16,CSM-01,Discussed the roadmap and the next release.
+AC-8481,2026-05-16,CSM-07,The support portal numbers look good; no changes needed.
+AC-8219,2026-05-16,CSM-06,The support portal numbers look good; no changes needed.
+AC-2801,2026-05-16,CSM-12,Reviewed the automation logs; nothing to change.
+AC-8927,2026-05-16,CSM-07,The regional pricing test is still running; results look flat.
+AC-2486,2026-05-17,CSM-03,The regional pricing test is still running; results look flat.
+AC-9711,2026-05-17,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-7320,2026-05-17,CSM-09,The support portal numbers look good; no changes needed.
+AC-2320,2026-05-17,CSM-01,Quarterly review; usage is steady and the team is happy.
+AC-3945,2026-05-18,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-8353,2026-05-18,CSM-04,The support portal numbers look good; no changes needed.
+AC-7536,2026-05-18,CSM-07,The regional pricing test is still running; results look flat.
+AC-5337,2026-05-18,CSM-06,Quarterly review; usage is steady and the team is happy.
+AC-2271,2026-05-19,CSM-03,Reviewed the automation logs; nothing to change.
+AC-2662,2026-05-19,CSM-02,Walked through the dashboard with a new team member.
+AC-6627,2026-05-20,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-7804,2026-05-20,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-3945,2026-05-21,CSM-04,The support portal numbers look good; no changes needed.
+AC-8474,2026-05-21,CSM-07,Discussed the roadmap and the next release. Their support team is flooded with where-is-my-order tickets.
+AC-8481,2026-05-21,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-8424,2026-05-22,CSM-02,Walked through the dashboard with a new team member.
+AC-9088,2026-05-22,CSM-08,The support portal numbers look good; no changes needed.
+AC-7405,2026-05-22,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-8870,2026-05-22,CSM-06,Their ops lead joined; went through last month's results.
+AC-4999,2026-05-24,CSM-01,Walked through the dashboard with a new team member.
+AC-5709,2026-05-24,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-2186,2026-05-25,CSM-04,Reviewed the automation logs; nothing to change.
+AC-2013,2026-05-25,CSM-11,Short call. Agreed to review again in two weeks.
+AC-7536,2026-05-25,CSM-07,Short call. Agreed to review again in two weeks. Their COO wants fewer manual reports and asked what we have on AI.
+AC-7468,2026-05-26,CSM-07,Walked through the dashboard with a new team member.
+AC-9974,2026-05-26,CSM-12,Discussed the roadmap and the next release.
+AC-1642,2026-05-26,CSM-07,The support portal numbers look good; no changes needed.
+AC-3243,2026-05-26,CSM-10,Discussed the roadmap and the next release.
+AC-7804,2026-05-26,CSM-12,Discussed the roadmap and the next release.
+AC-3887,2026-05-26,CSM-04,Short call. Agreed to review again in two weeks.
+AC-7164,2026-05-26,CSM-02,Reviewed the automation logs; nothing to change.
+AC-7499,2026-05-27,CSM-07,Discussed the roadmap and the next release.
+AC-3490,2026-05-27,CSM-05,The support portal numbers look good; no changes needed.
+AC-6572,2026-05-27,CSM-11,Their ops lead joined; went through last month's results.
+AC-9088,2026-05-27,CSM-08,The support portal numbers look good; no changes needed. A new business unit is starting next quarter and they asked to add it.
+AC-2696,2026-05-27,CSM-03,Their ops lead joined; went through last month's results.
+AC-1003,2026-05-27,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-6627,2026-05-28,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-9758,2026-05-28,CSM-06,Quarterly review; usage is steady and the team is happy.
+AC-8870,2026-05-28,CSM-06,Walked through the dashboard with a new team member.
+AC-9604,2026-06-01,CSM-08,Their ops lead joined; went through last month's results. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-8474,2026-06-01,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-8564,2026-06-01,CSM-10,Their ops lead joined; went through last month's results.
+AC-8996,2026-06-01,CSM-11,Reviewed the automation logs; nothing to change.
+AC-9711,2026-06-02,CSM-03,Walked through the dashboard with a new team member.
+AC-2662,2026-06-02,CSM-02,Their ops lead joined; went through last month's results.
+AC-5717,2026-06-03,CSM-02,Checked the API limits after their traffic spike; all fine. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-8301,2026-06-03,CSM-03,Discussed the roadmap and the next release.
+AC-3433,2026-06-03,CSM-10,Discussed the roadmap and the next release.
+AC-9711,2026-06-04,CSM-03,The support portal numbers look good; no changes needed.
+AC-7536,2026-06-04,CSM-07,The regional pricing test is still running; results look flat.
+AC-7851,2026-06-05,CSM-07,Short call. Agreed to review again in two weeks.
+AC-3028,2026-06-05,CSM-11,The support portal numbers look good; no changes needed.
+AC-7499,2026-06-05,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-1369,2026-06-05,CSM-03,Short call. Agreed to review again in two weeks.
+AC-5709,2026-06-05,CSM-11,The support portal numbers look good; no changes needed.
+AC-3645,2026-06-05,CSM-03,Short call. Agreed to review again in two weeks.
+AC-4822,2026-06-06,CSM-01,The support portal numbers look good; no changes needed.
+AC-9133,2026-06-07,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-4999,2026-06-07,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-1994,2026-06-07,CSM-04,Short call. Agreed to review again in two weeks.
+AC-1965,2026-06-07,CSM-04,Reviewed the automation logs; nothing to change.
+AC-5304,2026-06-07,CSM-01,Reviewed the automation logs; nothing to change.
+AC-6109,2026-06-07,CSM-11,Walked through the dashboard with a new team member.
+AC-7499,2026-06-08,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-5919,2026-06-08,CSM-05,Short call. Agreed to review again in two weeks.
+AC-2199,2026-06-08,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-2533,2026-06-08,CSM-12,Their ops lead joined; went through last month's results.
+AC-6054,2026-06-09,CSM-06,Reviewed the automation logs; nothing to change.
+AC-5717,2026-06-09,CSM-02,The support portal numbers look good; no changes needed.
+AC-7850,2026-06-09,CSM-01,The regional pricing test is still running; results look flat.
+AC-8301,2026-06-09,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-9758,2026-06-09,CSM-06,Reviewed the automation logs; nothing to change.
+AC-2662,2026-06-09,CSM-02,Their ops lead joined; went through last month's results. They are launching in Canada next quarter and asked how we can support it.
+AC-6627,2026-06-10,UNASSIGNED,Reviewed the automation logs; nothing to change.
+AC-4822,2026-06-10,CSM-01,Discussed the roadmap and the next release.
+AC-8945,2026-06-10,CSM-05,Their ops lead joined; went through last month's results.
+AC-3028,2026-06-11,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-3243,2026-06-11,CSM-10,The regional pricing test is still running; results look flat.
+AC-6878,2026-06-11,CSM-12,Short call. Agreed to review again in two weeks.
+AC-7164,2026-06-11,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-2486,2026-06-12,CSM-03,Walked through the dashboard with a new team member.
+AC-1994,2026-06-12,CSM-04,The support portal numbers look good; no changes needed.
+AC-4122,2026-06-12,CSM-04,The support portal numbers look good; no changes needed. They are launching in Canada next quarter and asked how we can support it.
+AC-6991,2026-06-13,CSM-10,The regional pricing test is still running; results look flat.
+AC-3028,2026-06-13,CSM-11,The regional pricing test is still running; results look flat.
+AC-1763,2026-06-13,CSM-05,Reviewed the automation logs; nothing to change.
+AC-3363,2026-06-13,CSM-12,Short call. Agreed to review again in two weeks.
+AC-6146,2026-06-13,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-2126,2026-06-13,CSM-07,Reviewed the automation logs; nothing to change.
+AC-8945,2026-06-13,CSM-05,The regional pricing test is still running; results look flat.
+AC-7457,2026-06-13,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-8219,2026-06-13,CSM-06,Reviewed the automation logs; nothing to change.
+AC-1003,2026-06-13,CSM-05,Walked through the dashboard with a new team member.
+AC-3363,2026-06-15,CSM-12,Their ops lead joined; went through last month's results.
+AC-8564,2026-06-15,CSM-10,The support portal numbers look good; no changes needed.
+AC-9133,2026-06-16,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-8628,2026-06-16,CSM-05,Discussed the roadmap and the next release.
+AC-7850,2026-06-16,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-3243,2026-06-16,CSM-10,The support portal numbers look good; no changes needed.
+AC-8005,2026-06-17,CSM-09,Discussed the roadmap and the next release.
+AC-6924,2026-06-17,CSM-08,Checked the API limits after their traffic spike; all fine.
+AC-5911,2026-06-17,CSM-07,The support portal numbers look good; no changes needed.
+AC-8870,2026-06-17,CSM-06,Discussed the roadmap and the next release.
+AC-4943,2026-06-18,CSM-02,Short call. Agreed to review again in two weeks.
+AC-3725,2026-06-18,CSM-03,Their ops lead joined; went through last month's results.
+AC-5619,2026-06-18,CSM-05,Discussed the roadmap and the next release.
+AC-7536,2026-06-18,CSM-07,Reviewed the automation logs; nothing to change.
+AC-2103,2026-06-18,CSM-03,Short call. Agreed to review again in two weeks.
+AC-8634,2026-06-18,CSM-12,The support portal numbers look good; no changes needed.
+AC-8628,2026-06-19,CSM-05,The regional pricing test is still running; results look flat.
+AC-9111,2026-06-19,CSM-01,Discussed the roadmap and the next release.
+AC-6627,2026-06-19,UNASSIGNED,The regional pricing test is still running; results look flat. They want to automate the weekly export and asked what it would take.
+AC-2320,2026-06-19,CSM-01,Discussed the roadmap and the next release.
+AC-3725,2026-06-19,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-3887,2026-06-19,CSM-04,Reviewed the automation logs; nothing to change.
+AC-7864,2026-06-19,CSM-04,Walked through the dashboard with a new team member.
+AC-8927,2026-06-19,CSM-07,The support portal numbers look good; no changes needed.
+AC-2929,2026-06-20,CSM-11,The support portal numbers look good; no changes needed. Their COO wants fewer manual reports and asked what we have on AI.
+AC-5070,2026-06-20,CSM-04,Their ops lead joined; went through last month's results.
+AC-9137,2026-06-20,CSM-05,Walked through the dashboard with a new team member.
+AC-6109,2026-06-20,CSM-11,Checked the API limits after their traffic spike; all fine.
+AC-8889,2026-06-21,CSM-02,Discussed the roadmap and the next release.
+AC-2486,2026-06-23,CSM-03,The support portal numbers look good; no changes needed.
+AC-5717,2026-06-23,CSM-02,Short call. Agreed to review again in two weeks.
+AC-9134,2026-06-23,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-4800,2026-06-23,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-5619,2026-06-23,CSM-05,The support portal numbers look good; no changes needed.
+AC-6957,2026-06-23,CSM-06,Walked through the dashboard with a new team member.
+AC-2542,2026-06-24,CSM-11,The support portal numbers look good; no changes needed.
+AC-2271,2026-06-24,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-9137,2026-06-24,CSM-05,Walked through the dashboard with a new team member.
+AC-9088,2026-06-24,CSM-08,Their ops lead joined; went through last month's results.
+AC-5304,2026-06-24,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-4517,2026-06-25,CSM-02,Quarterly review; usage is steady and the team is happy.
+AC-2533,2026-06-25,CSM-12,Short call. Agreed to review again in two weeks.
+AC-6685,2026-06-25,CSM-05,Reviewed the automation logs; nothing to change.
+AC-2533,2026-06-26,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-2918,2026-06-26,CSM-10,The regional pricing test is still running; results look flat.
+AC-7049,2026-06-26,CSM-03,Walked through the dashboard with a new team member. They acquired a smaller brand and want it in a separate workspace.
+AC-9313,2026-06-27,UNASSIGNED,The support portal numbers look good; no changes needed.
+AC-2486,2026-06-27,CSM-03,The support portal numbers look good; no changes needed.
+AC-3028,2026-06-27,CSM-11,Reviewed the automation logs; nothing to change.
+AC-1642,2026-06-28,CSM-07,Discussed the roadmap and the next release.
+AC-3119,2026-06-28,CSM-03,Walked through the dashboard with a new team member.
+AC-4800,2026-06-28,CSM-05,The regional pricing test is still running; results look flat.
+AC-2103,2026-06-28,CSM-03,The support portal numbers look good; no changes needed.
+AC-4407,2026-06-28,UNASSIGNED,Checked the API limits after their traffic spike; all fine.
+AC-4943,2026-07-01,CSM-02,Short call. Agreed to review again in two weeks.
+AC-1642,2026-07-01,CSM-07,Their ops lead joined; went through last month's results.
+AC-1369,2026-07-02,CSM-03,Their ops lead joined; went through last month's results.
+AC-3056,2026-07-02,UNASSIGNED,The regional pricing test is still running; results look flat. Expanding to the UK in January; asked how local pricing would work.
+AC-4657,2026-07-03,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-5552,2026-07-03,CSM-10,Short call. Agreed to review again in two weeks.
+AC-2103,2026-07-03,CSM-03,Discussed the roadmap and the next release.
+AC-2064,2026-07-04,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-7804,2026-07-04,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-4800,2026-07-04,CSM-05,Reviewed the automation logs; nothing to change.
+AC-3987,2026-07-04,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-4622,2026-07-05,CSM-08,Reviewed the automation logs; nothing to change.
+AC-2028,2026-07-05,CSM-12,Short call. Agreed to review again in two weeks.
+AC-5070,2026-07-05,CSM-04,The support portal numbers look good; no changes needed.
+AC-8359,2026-07-05,CSM-03,Reviewed the automation logs; nothing to change.
+AC-6991,2026-07-06,CSM-10,Reviewed the automation logs; nothing to change.
+AC-4078,2026-07-06,CSM-01,Reviewed the automation logs; nothing to change.
+AC-9711,2026-07-06,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-5070,2026-07-06,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-6823,2026-07-06,CSM-07,Their ops lead joined; went through last month's results.
+AC-1965,2026-07-06,CSM-04,Short call. Agreed to review again in two weeks.
+AC-3119,2026-07-06,CSM-03,The regional pricing test is still running; results look flat. A new business unit is starting next quarter and they asked to add it.
+AC-3987,2026-07-06,CSM-03,Walked through the dashboard with a new team member.
+AC-2103,2026-07-06,CSM-03,The support portal numbers look good; no changes needed.
+AC-9604,2026-07-07,CSM-08,Walked through the dashboard with a new team member.
+AC-6627,2026-07-07,UNASSIGNED,They asked for an invoice copy and an updated billing contact.
+AC-3887,2026-07-07,CSM-04,The support portal numbers look good; no changes needed.
+AC-1614,2026-07-08,CSM-12,The regional pricing test is still running; results look flat.
+AC-1642,2026-07-08,CSM-07,Discussed the roadmap and the next release.
+AC-6685,2026-07-08,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-2533,2026-07-09,CSM-12,Their ops lead joined; went through last month's results.
+AC-5056,2026-07-09,CSM-07,The regional pricing test is still running; results look flat.
+AC-9974,2026-07-10,CSM-12,Checked the API limits after their traffic spike; all fine.
+AC-1642,2026-07-10,CSM-07,Discussed the roadmap and the next release.
+AC-5552,2026-07-10,CSM-10,The support portal numbers look good; no changes needed.
+AC-6691,2026-07-10,CSM-02,Walked through the dashboard with a new team member.
+AC-6109,2026-07-10,CSM-11,Discussed the roadmap and the next release.
+AC-5662,2026-07-11,CSM-04,The regional pricing test is still running; results look flat.
+AC-7320,2026-07-11,CSM-09,The support portal numbers look good; no changes needed. They acquired a smaller brand and want it in a separate workspace.
+AC-2918,2026-07-11,CSM-10,Their ops lead joined; went through last month's results.
+AC-6685,2026-07-12,CSM-05,Their ops lead joined; went through last month's results.
+AC-3645,2026-07-12,CSM-03,The support portal numbers look good; no changes needed.
+AC-3887,2026-07-13,CSM-04,Walked through the dashboard with a new team member.
+AC-3987,2026-07-13,CSM-03,The support portal numbers look good; no changes needed.
+AC-8219,2026-07-13,CSM-06,They asked for an invoice copy and an updated billing contact.
+AC-2801,2026-07-13,CSM-12,Short call. Agreed to review again in two weeks.
+AC-8927,2026-07-13,CSM-07,The regional pricing test is still running; results look flat.
+AC-9459,2026-07-13,CSM-08,The support portal numbers look good; no changes needed.
+AC-5662,2026-07-14,CSM-04,Discussed the roadmap and the next release.
+AC-3945,2026-07-15,CSM-04,The support portal numbers look good; no changes needed.
+AC-6572,2026-07-15,CSM-11,Short call. Agreed to review again in two weeks.
+AC-2918,2026-07-15,CSM-10,Short call. Agreed to review again in two weeks.
+AC-6691,2026-07-15,CSM-02,Short call. Agreed to review again in two weeks.
+AC-5422,2026-07-16,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-6957,2026-07-16,CSM-06,Short call. Agreed to review again in two weeks.
+AC-5132,2026-07-16,CSM-03,Quarterly review; usage is steady and the team is happy.
+AC-4517,2026-07-17,CSM-02,The regional pricing test is still running; results look flat.
+AC-2199,2026-07-17,CSM-09,Discussed the roadmap and the next release.
+AC-7850,2026-07-17,CSM-01,Reviewed the automation logs; nothing to change.
+AC-3725,2026-07-17,CSM-03,Their ops lead joined; went through last month's results.
+AC-5717,2026-07-18,CSM-02,Reviewed the automation logs; nothing to change.
+AC-2199,2026-07-18,CSM-09,The regional pricing test is still running; results look flat.
+AC-2064,2026-07-18,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-5056,2026-07-18,CSM-07,Their ops lead joined; went through last month's results.
+AC-3945,2026-07-19,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-9604,2026-07-19,CSM-08,Reviewed the automation logs; nothing to change.
+AC-2934,2026-07-19,CSM-09,They asked for an invoice copy and an updated billing contact.
+AC-2934,2026-07-19,CSM-09,Their ops lead joined; went through last month's results.
+AC-2320,2026-07-19,CSM-01,Checked the API limits after their traffic spike; all fine.
+AC-8053,2026-07-19,CSM-02,Reviewed the automation logs; nothing to change.
+AC-3645,2026-07-19,CSM-03,The support portal numbers look good; no changes needed.
+AC-8053,2026-07-20,CSM-02,Reviewed the automation logs; nothing to change.
+AC-2486,2026-07-21,CSM-03,The regional pricing test is still running; results look flat.
+AC-2341,2026-07-21,CSM-08,Reviewed the automation logs; nothing to change. They acquired a smaller brand and want it in a separate workspace.
+AC-6627,2026-07-21,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-6109,2026-07-21,CSM-11,Discussed the roadmap and the next release.
+AC-2186,2026-07-22,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-2596,2026-07-23,CSM-10,Short call. Agreed to review again in two weeks.
+AC-4999,2026-07-23,CSM-01,Short call. Agreed to review again in two weeks.
+AC-7909,2026-07-23,CSM-11,The support portal numbers look good; no changes needed. They are launching in Canada next quarter and asked how we can support it.
+AC-1642,2026-07-23,CSM-07,Discussed the roadmap and the next release.
+AC-7405,2026-07-23,CSM-03,The support portal numbers look good; no changes needed.
+AC-1968,2026-07-24,CSM-07,Checked the API limits after their traffic spike; all fine. They acquired a smaller brand and want it in a separate workspace.
+AC-8301,2026-07-24,CSM-03,Walked through the dashboard with a new team member.
+AC-3753,2026-07-24,CSM-01,The support portal numbers look good; no changes needed.
+AC-2064,2026-07-25,UNASSIGNED,The regional pricing test is still running; results look flat.
+AC-4575,2026-07-25,CSM-02,The regional pricing test is still running; results look flat.
+AC-5056,2026-07-26,CSM-07,The support portal numbers look good; no changes needed. They are luanching in Canada next quarter and asked how we can support it.
+AC-4517,2026-07-27,CSM-02,Discussed the roadmap and the next release.
+AC-8424,2026-07-27,CSM-02,Discussed the roadmap and the next release.
+AC-4800,2026-07-27,CSM-05,The support portal numbers look good; no changes needed.
+AC-5337,2026-07-27,CSM-06,The support portal numbers look good; no changes needed.
+AC-9459,2026-07-27,CSM-08,Checked the API limits after their traffic spike; all fine.
+AC-5552,2026-07-28,CSM-10,The support portal numbers look good; no changes needed. They open a warehouse in the Netherlands next quarter and asked about EU pricing.
+AC-1884,2026-07-28,CSM-03,The support portal numbers look good; no changes needed.
+AC-4800,2026-08-01,CSM-05,The regional pricing test is still running; results look flat.
+AC-6571,2026-08-01,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-8870,2026-08-01,CSM-06,The support portal numbers look good; no changes needed.
+AC-6627,2026-08-02,UNASSIGNED,Reviewed the automation logs; nothing to change.
+AC-1994,2026-08-02,CSM-04,Their ops lead joined; went through last month's results.
+AC-1197,2026-08-02,CSM-05,Reviewed the automation logs; nothing to change.
+AC-8870,2026-08-02,CSM-06,Checked the API limits after their traffic spike; all fine.
+AC-2674,2026-08-02,CSM-11,The regional pricing test is still running; results look flat.
+AC-7850,2026-08-03,CSM-01,Discussed the roadmap and the next release.
+AC-4800,2026-08-03,CSM-05,Short call. Agreed to review again in two weeks.
+AC-6220,2026-08-03,CSM-06,The support portal numbers look good; no changes needed.
+AC-9313,2026-08-04,UNASSIGNED,Discussed the roadmap and the next release.
+AC-1369,2026-08-04,CSM-03,Their ops lead joined; went through last month's results.
+AC-8634,2026-08-04,CSM-12,The regional pricing test is still running; results look flat.
+AC-5561,2026-08-05,CSM-12,The regional pricing test is still running; results look flat.
+AC-7457,2026-08-05,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-6571,2026-08-05,CSM-04,Reviewed the automation logs; nothing to change.
+AC-2677,2026-08-05,CSM-05,Discussed the roadmap and the next release.
+AC-3961,2026-08-06,CSM-04,Walked through the dashboard with a new team member.
+AC-2028,2026-08-06,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-3645,2026-08-06,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-2408,2026-08-07,CSM-06,The regional pricing test is still running; results look flat.
+AC-2271,2026-08-07,CSM-03,The regional pricing test is still running; results look flat.
+AC-9711,2026-08-08,CSM-03,The regional pricing test is still running; results look flat.
+AC-1861,2026-08-08,CSM-12,The support portal numbers look good; no changes needed.
+AC-9858,2026-08-09,UNASSIGNED,The support portal numbers look good; no changes needed.
+AC-5070,2026-08-09,CSM-04,Short call. Agreed to review again in two weeks.
+AC-8301,2026-08-09,CSM-03,Walked through the dashboard with a new team member.
+AC-3753,2026-08-09,CSM-01,Checked the API limits after their traffic spike; all fine.
+AC-4999,2026-08-10,CSM-01,Their ops lead joined; went through last month's results. A new business unit is starting next quarter and they asked to add it.
+AC-4122,2026-08-10,CSM-04,Checked the API limits after their traffic spike; all fine.
+AC-2359,2026-08-12,CSM-11,Short call. Agreed to review again in two weeks.
+AC-2359,2026-08-12,CSM-11,Reviewed the automation logs; nothing to change.
+AC-8219,2026-08-12,CSM-06,Discussed the roadmap and the next release.
+AC-9011,2026-08-14,CSM-05,Their ops lead joined; went through last month's results.
+AC-8474,2026-08-14,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-6571,2026-08-14,CSM-04,The regional pricing test is still running; results look flat.
+AC-2677,2026-08-14,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-4517,2026-08-15,CSM-02,Quarterly review; usage is steady and the team is happy.
+AC-9604,2026-08-15,CSM-08,Checked the API limits after their traffic spike; all fine.
+AC-4800,2026-08-15,CSM-05,The support portal numbers look good; no changes needed.
+AC-1614,2026-08-16,CSM-12,The support portal numbers look good; no changes needed.
+AC-2533,2026-08-16,CSM-12,Reviewed the automation logs; nothing to change.
+AC-8889,2026-08-16,CSM-02,The support portal numbers look good; no changes needed.
+AC-7560,2026-08-16,CSM-12,Their ops lead joined; went through last month's results.
+AC-9791,2026-08-16,CSM-11,Reviewed the automation logs; nothing to change.
+AC-2144,2026-08-17,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-7536,2026-08-17,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-1791,2026-08-18,CSM-02,Their ops lead joined; went through last month's results.
+AC-1791,2026-08-18,CSM-02,They asked for an invoice copy and an updated billing contact.
+AC-5070,2026-08-18,CSM-04,The regional pricing test is still running; results look flat.
+AC-4999,2026-08-18,CSM-01,Short call. Agreed to review again in two weeks.
+AC-6627,2026-08-18,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-5717,2026-08-18,CSM-02,Short call. Agreed to review again in two weeks.
+AC-5744,2026-08-19,CSM-06,The regional pricing test is still running; results look flat. Their support team is flooded with where-is-my-order tickets.
+AC-7405,2026-08-19,CSM-03,The regional pricing test is still running; results look flat.
+AC-7405,2026-08-19,CSM-03,Checked the API limits after their traffic spike; all fine. Their team still does the reconciliation by hand and asked if we can automate it.
+AC-6305,2026-08-20,CSM-01,Walked through the dashboard with a new team member.
+AC-9779,2026-08-20,CSM-09,They asked for an invoice copy and an updated billing contact.
+AC-5662,2026-08-20,CSM-04,The regional pricing test is still running; results look flat.
+AC-9974,2026-08-21,CSM-12,Their ops lead joined; went through last month's results.
+AC-4374,2026-08-21,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-9133,2026-08-21,CSM-07,Short call. Agreed to review again in two weeks.
+AC-8353,2026-08-21,CSM-04,Checked the API limits after their traffic spike; all fine.
+AC-8767,2026-08-21,CSM-05,Discussed the roadmap and the next release.
+AC-2064,2026-08-21,UNASSIGNED,Quarterly review; usage is steady and the team is happy.
+AC-6823,2026-08-21,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-1614,2026-08-22,CSM-12,Walked through the dashboard with a new team member.
+AC-5662,2026-08-22,CSM-04,The support portal numbers look good; no changes needed.
+AC-8945,2026-08-22,CSM-05,Walked through the dashboard with a new team member.
+AC-2889,2026-08-22,CSM-02,The support portal numbers look good; no changes needed.
+AC-7909,2026-08-23,CSM-11,The international expansion is on hold until next year.
+AC-3243,2026-08-23,CSM-10,They asked for an invoice copy and an updated billing contact.
+AC-2696,2026-08-23,CSM-03,Reviewed the automation logs; nothing to change.
+AC-8767,2026-08-24,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-8359,2026-08-24,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-8359,2026-08-24,CSM-03,Short call. Agreed to review again in two weeks.
+AC-3361,2026-08-24,CSM-01,Short call. Agreed to review again in two weeks.
+AC-4657,2026-08-25,CSM-09,Walked through the dashboard with a new team member.
+AC-2929,2026-08-25,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-7580,2026-08-25,CSM-07,Their ops lead joined; went through last month's results. Their COO wants fewer manual reports and asked what we have on AI.
+AC-7457,2026-08-25,CSM-07,The regional pricing test is still running; results look flat.
+AC-6305,2026-08-26,CSM-01,Walked through the dashboard with a new team member.
+AC-7850,2026-08-26,CSM-01,Walked through the dashboard with a new team member.
+AC-5056,2026-08-26,CSM-07,Quarterly review; usage is steady and the team is happy.
+AC-3056,2026-08-26,UNASSIGNED,Short call. Agreed to review again in two weeks.
+AC-6924,2026-08-27,CSM-08,The regional pricing test is still running; results look flat.
+AC-9137,2026-08-27,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-8870,2026-08-27,CSM-06,Discussed the roadmap and the next release.
+AC-7468,2026-08-28,CSM-07,Their ops lead joined; went through last month's results.
+AC-2688,2026-09-01,CSM-08,Discussed the roadmap and the next release. They are launching in Canada next quarter and aksed how we can support it.
+AC-1369,2026-09-01,CSM-03,Their ops lead joined; went through last month's results.
+AC-7580,2026-09-01,CSM-07,Reviewed the automation logs; nothing to change.
+AC-4822,2026-09-01,CSM-01,Walked through the dashboard with a new team member.
+AC-6305,2026-09-02,CSM-01,Short call. Agreed to review again in two weeks.
+AC-2028,2026-09-02,CSM-12,Discussed the roadmap and the next release.
+AC-9604,2026-09-02,CSM-08,Reviewed the automation logs; nothing to change.
+AC-6957,2026-09-02,CSM-06,Their ops lead joined; went through last month's results.
+AC-3645,2026-09-02,CSM-03,Short call. Agreed to review again in two weeks.
+AC-7468,2026-09-03,CSM-07,The support portal numbers look good; no changes needed.
+AC-3181,2026-09-03,CSM-04,Reviewed the automation logs; nothing to change. They want customers to self-serve status questions instead of emailing support.
+AC-8353,2026-09-03,CSM-04,The regional pricing test is still running; results look flat.
+AC-3119,2026-09-03,CSM-03,Short call. Agreed to review again in two weeks.
+AC-1614,2026-09-04,CSM-12,Reviewed the automation logs; nothing to change.
+AC-2408,2026-09-04,CSM-06,Walked through the dashboard with a new team member.
+AC-2199,2026-09-04,CSM-09,Checked the API limits after their traffic spike; all fine.
+AC-7850,2026-09-04,CSM-01,They asked for an invoice copy and an updated billing contact.
+AC-6572,2026-09-04,CSM-11,Short call. Agreed to review again in two weeks.
+AC-5056,2026-09-04,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-6878,2026-09-04,CSM-12,They asked for an invoice copy and an updated billing contact.
+AC-8481,2026-09-04,CSM-07,Short call. Agreed to review again in two weeks.
+AC-7521,2026-09-04,CSM-08,Discussed the roadmap and the next release.
+AC-2662,2026-09-04,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-5132,2026-09-04,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-8634,2026-09-04,CSM-12,Short call. Agreed to review again in two weeks.
+AC-7851,2026-09-05,CSM-07,Discussed the roadmap and the next release.
+AC-8628,2026-09-06,CSM-05,Quarterly review; usage is steady and the team is happy.
+AC-2199,2026-09-06,CSM-09,Short call. Agreed to review again in two weeks.
+AC-4517,2026-09-07,CSM-02,The regional pricing test is still running; results look flat.
+AC-4078,2026-09-07,CSM-01,Their ops lead joined; went through last month's results.
+AC-8767,2026-09-07,CSM-05,Reviewed the automation logs; nothing to change.
+AC-8841,2026-09-07,CSM-10,Quarterly review; usage is steady and the team is happy.
+AC-6685,2026-09-08,CSM-05,The regional pricing test is still running; results look flat.
+AC-7405,2026-09-08,CSM-03,Reviewed the automation logs; nothing to change.
+AC-1003,2026-09-08,CSM-05,The support portal numbers look good; no changes needed.
+AC-1003,2026-09-08,CSM-05,They asked for an invoice copy and an updated billing contact.
+AC-1417,2026-09-08,CSM-11,Discussed the roadmap and the next release. They want custmoers to self-serve status questions instead of emailing support.
+AC-1950,2026-09-09,CSM-05,Reviewed the automation logs; nothing to change. Their CEO is pushing every vendor on AI and asked what we offer.
+AC-7499,2026-09-09,CSM-07,Short call. Agreed to review again in two weeks.
+AC-1763,2026-09-09,CSM-05,Walked through the dashboard with a new team member.
+AC-4078,2026-09-09,CSM-01,Walked through the dashboard with a new team member.
+AC-4575,2026-09-09,CSM-02,Their ops lead joined; went through last month's results.
+AC-8053,2026-09-09,CSM-02,Their ops lead joined; went through last month's results.
+AC-3361,2026-09-09,CSM-01,Walked through the dashboard with a new team member.
+AC-2486,2026-09-10,CSM-03,The support portal numbers look good; no changes needed.
+AC-6627,2026-09-10,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-2064,2026-09-10,UNASSIGNED,Walked through the dashboard with a new team member.
+AC-6823,2026-09-10,CSM-07,Reviewed the automation logs; nothing to change.
+AC-7560,2026-09-10,CSM-12,Their ops lead joined; went through last month's results.
+AC-2028,2026-09-11,CSM-12,Their ops lead joined; went through last month's results.
+AC-2341,2026-09-11,CSM-08,Their ops lead joined; went through last month's results.
+AC-6572,2026-09-11,CSM-11,The regional pricing test is still running; results look flat.
+AC-3119,2026-09-11,CSM-03,Reviewed the automation logs; nothing to change.
+AC-9758,2026-09-11,CSM-06,Short call. Agreed to review again in two weeks.
+AC-2801,2026-09-11,CSM-12,Short call. Agreed to review again in two weeks.
+AC-6109,2026-09-11,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-1369,2026-09-12,CSM-03,Short call. Agreed to review again in two weeks.
+AC-2918,2026-09-12,CSM-10,Reviewed the automation logs; nothing to change.
+AC-1067,2026-09-12,CSM-07,The support portal numbers look good; no changes needed.
+AC-8481,2026-09-12,CSM-07,They asked for an invoice copy and an updated billing contact.
+AC-7536,2026-09-12,CSM-07,Checked the API limits after their traffic spike; all fine.
+AC-6957,2026-09-12,CSM-06,Walked through the dashboard with a new team member.
+AC-4943,2026-09-13,CSM-02,Checked the API limits after their traffic spike; all fine.
+AC-2929,2026-09-13,CSM-11,Quarterly review; usage is steady and the team is happy.
+AC-8005,2026-09-13,CSM-09,The support portal numbers look good; no changes needed.
+AC-7405,2026-09-13,CSM-03,They decided against automating it for now.
+AC-2103,2026-09-13,CSM-03,Short call. Agreed to review again in two weeks. Asked for a page where their customers can check order status.
+AC-3361,2026-09-13,CSM-01,The support portal numbers look good; no changes needed.
+AC-1994,2026-09-14,CSM-04,Quarterly review; usage is steady and the team is happy.
+AC-1369,2026-09-14,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-3725,2026-09-15,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-7499,2026-09-16,CSM-07,Walked through the dashboard with a new team member.
+AC-7909,2026-09-16,CSM-11,Short call. Agreed to review again in two weeks.
+AC-2271,2026-09-16,CSM-03,Discussed the roadmap and the next release.
+AC-8767,2026-09-16,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-9758,2026-09-16,CSM-06,The support portal numbers look good; no changes needed.
+AC-6305,2026-09-17,CSM-01,The support portal numbers look good; no changes needed.
+AC-7499,2026-09-17,CSM-07,Reviewed the automation logs; nothing to change.
+AC-6685,2026-09-17,CSM-05,Short call. Agreed to review again in two weeks. Their support team is flooded with where-is-my-order tickets.
+AC-1965,2026-09-17,CSM-04,They asked for an invoice copy and an updated billing contact.
+AC-8996,2026-09-17,CSM-11,Discussed the roadmap and the next release.
+AC-1976,2026-09-18,CSM-03,Walked through the dashboard with a new team member.
+AC-1369,2026-09-18,CSM-03,They asked for an invoice copy and an updated billing contact.
+AC-7864,2026-09-19,CSM-04,Discussed the roadmap and the next release.
+AC-9791,2026-09-19,CSM-11,They asked for an invoice copy and an updated billing contact.
+AC-8628,2026-09-20,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-5709,2026-09-20,CSM-11,The regional pricing test is still running; results look flat.
+AC-1003,2026-09-22,CSM-05,Discussed the roadmap and the next release.
+AC-5132,2026-09-22,CSM-03,Reviewed the automation logs; nothing to change.
+AC-7499,2026-09-23,CSM-07,Discussed the roadmap and the next release.
+AC-3961,2026-09-23,CSM-04,Reviewed the automation logs; nothing to change.
+AC-7804,2026-09-23,CSM-12,Quarterly review; usage is steady and the team is happy.
+AC-5619,2026-09-24,CSM-05,Checked the API limits after their traffic spike; all fine.
+AC-2103,2026-09-24,CSM-03,The support portal numbers look good; no changes needed.
+AC-8996,2026-09-24,CSM-11,Short call. Agreed to review again in two weeks.
+AC-8996,2026-09-25,CSM-11,Walked through the dashboard with a new team member.
+AC-3361,2026-09-25,CSM-01,The support portal numbers look good; no changes needed.
+AC-8359,2026-09-26,CSM-03,Checked the API limits after their traffic spike; all fine.
+AC-5337,2026-09-27,CSM-06,Short call. Agreed to review again in two weeks.
+AC-9133,2026-09-28,CSM-07,The regional pricing test is still running; results look flat.
+AC-4575,2026-09-28,CSM-02,Short call. Agreed to review again in two weeks.
+AC-7560,2026-09-28,CSM-12,Short call. Agreed to review again in two weeks.
