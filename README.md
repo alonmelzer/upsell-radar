@@ -4,8 +4,6 @@
 
 A Python engine, built with **Claude Code** as my AI coding agent. It reads monthly account data and CSM meeting notes, **skips accounts at risk of leaving**, checks every other account against six upsell offers, and picks the **top 5 per CSM**. It **creates the deals in HubSpot automatically** and emails each CSM their list, with a link to every deal. A rerun never creates a duplicate.
 
-I built it **live in 2 hours** from a RevOps brief: a real problem, a fixed clock. The company, products, offers and data are illustrative, to keep the original brief confidential; the build is real.
-
 Built by [Alon Melzer](https://www.linkedin.com/in/alon-melzer/) · Portfolio: [alonmelzer.github.io](https://alonmelzer.github.io)
 
 ## One run on the sample data
@@ -49,3 +47,6 @@ For HubSpot: copy `.env.example` to `.env`, add a private-app token and your pip
 - `.env.example`: the settings a live run needs
 
 **Not included, on purpose:** the original company, products, offers and data, API keys, pipeline IDs and any real email address.
+
+---
+I built it live in 2 hours from a RevOps brief: a real problem, a fixed clock. The company, products, offers and data are illustrative, to keep the original brief confidential; the build is real.
